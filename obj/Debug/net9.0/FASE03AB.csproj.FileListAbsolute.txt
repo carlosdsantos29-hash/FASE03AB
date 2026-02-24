@@ -1,0 +1,14 @@
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\bin\Debug\net9.0\FASE03AB.exe
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\bin\Debug\net9.0\FASE03AB.deps.json
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\bin\Debug\net9.0\FASE03AB.runtimeconfig.json
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\bin\Debug\net9.0\FASE03AB.dll
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\bin\Debug\net9.0\FASE03AB.pdb
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.AssemblyInfoInputs.cache
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.AssemblyInfo.cs
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.csproj.CoreCompileInputs.cache
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.dll
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\refint\FASE03AB.dll
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.pdb
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\FASE03AB.genruntimeconfig.cache
+C:\Users\viana\source\repos\FASE03AB\FASE03AB\obj\Debug\net9.0\ref\FASE03AB.dll
